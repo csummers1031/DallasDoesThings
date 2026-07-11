@@ -1,0 +1,416 @@
+[
+  {
+    "slug": "deep-ellum",
+    "name": "Deep Ellum",
+    "zone": "Dallas Core",
+    "lat": 32.784,
+    "lng": -96.784,
+    "population": 4600,
+    "blurb": "Deep Ellum grew out of the 1920s blues clubs east of downtown and never lost the volume. Today its brick warehouses hold tattoo shops, breweries, murals on every wall, and the densest run of live-music rooms in Texas. Come hungry, stay late, and park once because everything is walkable."
+  },
+  {
+    "slug": "bishop-arts",
+    "name": "Bishop Arts",
+    "zone": "Dallas Core",
+    "lat": 32.745,
+    "lng": -96.828,
+    "population": 9200,
+    "blurb": "The Bishop Arts District packs more than sixty independent shops, galleries, and restaurants into a few walkable blocks of north Oak Cliff. It's the rare Dallas neighborhood built for strolling — pie at Emporium Pies, a browse through record and letterpress shops, and dinner on a patio strung with lights."
+  },
+  {
+    "slug": "downtown-dallas",
+    "name": "Downtown Dallas",
+    "zone": "Dallas Core",
+    "lat": 32.781,
+    "lng": -96.797,
+    "population": 15000,
+    "blurb": "Downtown Dallas is where the skyline earns its postcard: the neon Pegasus, the glowing green Bank of America tower, and Klyde Warren Park decked over a freeway. Museums, the Arts District, and a fast-growing residential core mean weekends here run from morning food trucks to late-night rooftop views."
+  },
+  {
+    "slug": "lower-greenville",
+    "name": "Lower Greenville",
+    "zone": "Dallas Core",
+    "lat": 32.812,
+    "lng": -96.77,
+    "population": 11000,
+    "blurb": "Lower Greenville is Dallas's classic bar-and-bungalow strip, anchored by the 1920s Granada Theater marquee. The avenue mixes date-night restaurants with dive bars that have poured for decades, and the surrounding M Streets keep it neighborly. It's the easiest place in the city to turn dinner into a whole night."
+  },
+  {
+    "slug": "stockyards",
+    "name": "Stockyards",
+    "zone": "Fort Worth",
+    "lat": 32.789,
+    "lng": -97.348,
+    "population": 2100,
+    "blurb": "The Fort Worth Stockyards are the only place in America with a twice-daily longhorn cattle drive down a brick street. Beyond the herd, Mule Alley's restored horse barns hold distilleries and shops, Billy Bob's claims the world's largest honky-tonk, and the rodeo runs every single weekend of the year."
+  },
+  {
+    "slug": "downtown-fort-worth",
+    "name": "Downtown Fort Worth",
+    "zone": "Fort Worth",
+    "lat": 32.755,
+    "lng": -97.331,
+    "population": 10500,
+    "blurb": "Downtown Fort Worth centers on Sundance Square, thirty-five blocks of red granite plazas, restored Art Deco facades, and the famous Chisholm Trail mural. It's compact, safe, and genuinely lively after dark — a downtown where people actually linger, from Bass Hall performances to late coffee under the umbrellas."
+  },
+  {
+    "slug": "cultural-district",
+    "name": "Cultural District",
+    "zone": "Fort Worth",
+    "lat": 32.748,
+    "lng": -97.365,
+    "population": 7800,
+    "blurb": "Fort Worth's Cultural District stacks the Kimbell, the Modern, the Amon Carter, and the Botanic Garden within a mile of each other — arguably the best museum density between the coasts. Louis Kahn's Kimbell building alone is worth the trip, and the surrounding avenues hide patio restaurants that locals guard jealously."
+  },
+  {
+    "slug": "weatherford",
+    "name": "Weatherford",
+    "zone": "Fort Worth",
+    "lat": 32.759,
+    "lng": -97.797,
+    "population": 33000,
+    "blurb": "Weatherford sits where the Metroplex gives way to ranch country, with a courthouse square straight out of a western and a legitimate claim as the Cutting Horse Capital of the World. Summer means Parker County peaches sold from tailgates; year-round it means antique shops and cafes circling the 1886 courthouse."
+  },
+  {
+    "slug": "plano",
+    "name": "Plano",
+    "zone": "North Suburbs",
+    "lat": 33.02,
+    "lng": -96.699,
+    "population": 290000,
+    "blurb": "Plano pairs corporate-headquarters polish with two genuinely distinct downtowns: the historic rail-stop shops of Downtown Plano and the glassy restaurant rows of Legacy West. Arbor Hills Nature Preserve adds two hundred acres of trails, making Plano one of the few suburbs where a full weekend never repeats itself."
+  },
+  {
+    "slug": "frisco",
+    "name": "Frisco",
+    "zone": "North Suburbs",
+    "lat": 33.15,
+    "lng": -96.824,
+    "population": 225000,
+    "blurb": "Frisco branded itself Sports City USA and backed it up: the Cowboys' Star complex, FC Dallas, the PGA's headquarters, and minor-league ball all sit inside city limits. Between games, the National Videogame Museum and the restaurant sprawl around Legacy keep one of America's fastest-growing cities busy."
+  },
+  {
+    "slug": "mckinney",
+    "name": "McKinney",
+    "zone": "North Suburbs",
+    "lat": 33.198,
+    "lng": -96.615,
+    "population": 210000,
+    "blurb": "McKinney's historic downtown square is the best-preserved in North Texas — 120-plus shops and restaurants in actual 19th-century buildings, not a themed reproduction. Add the Heard Natural Science Museum's wetlands boardwalk and a fast-growing craft scene at TUPPS Brewery, and it's a suburb with real texture."
+  },
+  {
+    "slug": "allen",
+    "name": "Allen",
+    "zone": "North Suburbs",
+    "lat": 33.103,
+    "lng": -96.671,
+    "population": 105000,
+    "blurb": "Allen is famous for a high-school football stadium that cost sixty million dollars, which tells you how seriously this town takes its weekends. Watters Creek's village green hosts live music by the water, The Village at Allen brings hockey and concerts, and Celebration Park ranks among the region's best free playgrounds."
+  },
+  {
+    "slug": "prosper",
+    "name": "Prosper",
+    "zone": "North Suburbs",
+    "lat": 33.236,
+    "lng": -96.801,
+    "population": 42000,
+    "blurb": "Prosper is the north edge of the boom — a town that jumped from cotton gins to million-dollar rooftops in a generation, and still keeps a working grain silo on its downtown skyline. Frontier Park's sports complex and a growing strip of local restaurants along Broadway give it weekend gravity of its own."
+  },
+  {
+    "slug": "celina",
+    "name": "Celina",
+    "zone": "North Suburbs",
+    "lat": 33.324,
+    "lng": -96.784,
+    "population": 30000,
+    "blurb": "Celina is the fastest-growing city in America by percentage several years running, yet its old downtown square still hosts Friday-night Cajun festivals and one of the state's great small-town football traditions. Catch it now: the square's bakeries and boutiques still feel like a farm town, minutes from brand-new master-planned sprawl."
+  },
+  {
+    "slug": "anna",
+    "name": "Anna",
+    "zone": "North Suburbs",
+    "lat": 33.349,
+    "lng": -96.548,
+    "population": 27000,
+    "blurb": "Anna sits at the top of the US-75 corridor, where Collin County's rooftops finally thin into blackland prairie. Natural Springs Park wraps a spring-fed lake with trails and fishing piers, and the town's new downtown district is rising around the old Interurban rail line that once ran all the way to Dallas."
+  },
+  {
+    "slug": "melissa",
+    "name": "Melissa",
+    "zone": "North Suburbs",
+    "lat": 33.286,
+    "lng": -96.573,
+    "population": 22000,
+    "blurb": "Melissa is a small town growing carefully, with a highly rated school district as its center of gravity and Bearcat football as its Friday religion. The Zadow Barn and old grain elevators nod to its farming roots, while new trails and parks knit together subdivisions that didn't exist five years ago."
+  },
+  {
+    "slug": "southlake",
+    "name": "Southlake",
+    "zone": "North Suburbs",
+    "lat": 32.941,
+    "lng": -97.134,
+    "population": 31000,
+    "blurb": "Southlake Town Square pioneered the open-air 'downtown built from scratch' concept, and two decades on it remains the polished heart of one of Texas's wealthiest zip codes. Expect flagship shopping, chef-driven patios, and a Saturday scene that runs from farmers market mornings to valet-parked date nights."
+  },
+  {
+    "slug": "flower-mound",
+    "name": "Flower Mound",
+    "zone": "North Suburbs",
+    "lat": 33.015,
+    "lng": -97.097,
+    "population": 78000,
+    "blurb": "Flower Mound takes its name from a genuine 12.5-acre prairie mound that still blooms every spring, protected in the middle of suburbia. The town backs onto Grapevine Lake's quieter north shore, with Twin Coves' paddleboard launches and miles of equestrian trails giving it more outdoors than its neighbors."
+  },
+  {
+    "slug": "lewisville",
+    "name": "Lewisville",
+    "zone": "North Suburbs",
+    "lat": 33.046,
+    "lng": -96.994,
+    "population": 115000,
+    "blurb": "Lewisville owns the big lake — Lewisville Lake draws boaters from across the region — and Old Town has quietly become one of the north side's best nights out, with the MCL Grand theater, brewery patios, and a lively bar row on Main Street. The LLELA nature preserve hides bison and river paddling trails minutes from I-35E."
+  },
+  {
+    "slug": "denton",
+    "name": "Denton",
+    "zone": "North Suburbs",
+    "lat": 33.215,
+    "lng": -97.133,
+    "population": 150000,
+    "blurb": "Denton is DFW's college town, powered by UNT's jazz program and TWU, with a courthouse square that stays loud past midnight. Its indie music scene punches far above its weight — Dan's Silverleaf and open-mic rooms feed a pipeline that produced Norah Jones — and the square's bookstores and bars give it a character no suburb can copy."
+  },
+  {
+    "slug": "the-colony",
+    "name": "The Colony",
+    "zone": "North Suburbs",
+    "lat": 33.089,
+    "lng": -96.886,
+    "population": 45000,
+    "blurb": "The Colony rebranded itself as an entertainment destination almost overnight when Grandscape landed: Scheels' Ferris wheel, a lagoon-side concert lawn, and one of the country's biggest entertainment developments now anchor the Lewisville Lake shoreline. The city's five-mile shoreline park keeps the original lake-town DNA alive."
+  },
+  {
+    "slug": "little-elm",
+    "name": "Little Elm",
+    "zone": "North Suburbs",
+    "lat": 33.163,
+    "lng": -96.938,
+    "population": 55000,
+    "blurb": "Little Elm has the only true beach scene in the northern suburbs — Little Elm Beach's sand volleyball courts and swim area sit right on Lewisville Lake, ringed by the Lakefront district's brewery and boardwalk restaurants. It's the closest DFW gets to a lake-town summer without leaving the Metroplex."
+  },
+  {
+    "slug": "carrollton",
+    "name": "Carrollton",
+    "zone": "North Suburbs",
+    "lat": 32.976,
+    "lng": -96.89,
+    "population": 135000,
+    "blurb": "Downtown Carrollton's historic square got a second life from the DART Green Line: vintage arcades, patio restaurants, and festivals now ring the gazebo where cotton wagons once parked. The city is also home to one of the region's best Korean food corridors along Old Denton Road — locals cross the Metroplex for it."
+  },
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "zone": "North Suburbs",
+    "lat": 32.962,
+    "lng": -96.829,
+    "population": 17000,
+    "blurb": "Addison crams nearly 200 restaurants into 4.4 square miles — the highest density in Texas — plus a season of big outdoor festivals at Addison Circle Park, including the region's definitive Oktoberfest. It's a town engineered for going out, with the WaterTower Theatre and comedy clubs filling the space between meals."
+  },
+  {
+    "slug": "richardson",
+    "name": "Richardson",
+    "zone": "North Suburbs",
+    "lat": 32.948,
+    "lng": -96.73,
+    "population": 120000,
+    "blurb": "Richardson is the Telecom Corridor by day and one of DFW's best international food cities by night — its Chinatown center and the restaurants around UT Dallas serve some of the region's most authentic Sichuan, Korean, and halal cooking. The Eisemann Center and Wildflower! festival anchor a legit arts calendar."
+  },
+  {
+    "slug": "coppell",
+    "name": "Coppell",
+    "zone": "North Suburbs",
+    "lat": 32.955,
+    "lng": -97.015,
+    "population": 42000,
+    "blurb": "Coppell keeps a small-town center — Old Town's farmers market is a Saturday institution — while sitting minutes from DFW Airport's north entrance. The Coppell Nature Park's forested trails and the Biodiversity Education Center give it a green streak, and its farm-to-table restaurant row punches above the town's size."
+  },
+  {
+    "slug": "grapevine",
+    "name": "Grapevine",
+    "zone": "Mid-Cities",
+    "lat": 32.934,
+    "lng": -97.078,
+    "population": 51000,
+    "blurb": "Grapevine leans hard into two identities and nails both: the official Christmas Capital of Texas, and the center of the Texas wine trail with tasting rooms lining a genuinely historic Main Street. The vintage railroad still steams to the Stockyards, and Grapevine Lake's marinas sit five minutes from the platform."
+  },
+  {
+    "slug": "colleyville",
+    "name": "Colleyville",
+    "zone": "Mid-Cities",
+    "lat": 32.881,
+    "lng": -97.155,
+    "population": 26000,
+    "blurb": "Colleyville is the quiet luxury of Northeast Tarrant County — estate lots under old pecan trees, a boutique grocery scene anchored by Market Street, and the Colleyville Piazza's fountain-side patios. The city's nature center hides five miles of wooded trails that most of DFW doesn't know exist."
+  },
+  {
+    "slug": "keller",
+    "name": "Keller",
+    "zone": "Mid-Cities",
+    "lat": 32.935,
+    "lng": -97.252,
+    "population": 46000,
+    "blurb": "Keller built its identity around Keller Town Center's lake and pavilion, where food-truck Fridays and outdoor concerts pull the whole town out on summer nights. The Big Bear Creek trail system threads the city end to end, and Old Town Keller's smokehouse-and-taproom strip keeps growing along US 377."
+  },
+  {
+    "slug": "roanoke",
+    "name": "Roanoke",
+    "zone": "Mid-Cities",
+    "lat": 33.004,
+    "lng": -97.226,
+    "population": 10000,
+    "blurb": "Roanoke holds the trademarked title 'Unique Dining Capital of Texas,' and its Oak Street delivers: a walkable strip where Babe's Chicken Dinner House started the pilgrimage and two dozen independent kitchens followed. For a town of ten thousand, its restaurant row draws crowds from across the Metroplex every weekend."
+  },
+  {
+    "slug": "euless",
+    "name": "Euless",
+    "zone": "Mid-Cities",
+    "lat": 32.837,
+    "lng": -97.082,
+    "population": 61000,
+    "blurb": "Euless is the Mid-Cities' quiet multicultural heart, home to one of the largest Tongan communities in America — Trinity High's haka before football games is a genuine DFW spectacle. The Arbor Daze festival, Bob Eden Park's rec complex, and a strong strip-mall food scene reward anyone who stops instead of driving through."
+  },
+  {
+    "slug": "bedford",
+    "name": "Bedford",
+    "zone": "Mid-Cities",
+    "lat": 32.844,
+    "lng": -97.143,
+    "population": 50000,
+    "blurb": "Bedford throws the Mid-Cities' biggest party — Bedford Blues & BBQ Festival draws national acts every Labor Day weekend to a city of fifty thousand. The rest of the year, the Boys Ranch Park aquatics complex and a tight cluster of neighborhood breweries and taquerias keep this HEB-corridor city busier than it looks."
+  },
+  {
+    "slug": "hurst",
+    "name": "Hurst",
+    "zone": "Mid-Cities",
+    "lat": 32.823,
+    "lng": -97.171,
+    "population": 40000,
+    "blurb": "Hurst grew up around North East Mall, still the retail anchor of the Mid-Cities, but its parks tell the better story: the Chisholm Trail once ran straight through town, and Chisholm Park's aquatic center and fishing pond mark the route. First-Friday food trucks and a tidy historic core round out the weekend."
+  },
+  {
+    "slug": "irving",
+    "name": "Irving",
+    "zone": "Mid-Cities",
+    "lat": 32.814,
+    "lng": -96.949,
+    "population": 255000,
+    "blurb": "Irving's Las Colinas district is the Metroplex's most underrated night out: gondolas on the Mandalay Canal, the Toyota Music Factory's concert pavilion ringed by two dozen restaurants, and the bronze Mustangs of Williams Square — the largest equestrian sculpture on earth. One of America's most diverse cities eats accordingly."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zone": "Mid-Cities",
+    "lat": 32.736,
+    "lng": -97.108,
+    "population": 400000,
+    "blurb": "Arlington is the entertainment capital of Texas by raw tonnage: the Cowboys' AT&T Stadium, the Rangers' Globe Life Field, Six Flags Over Texas, and the Texas Live! district all sit within one square mile. No other American city packs this much big-league spectacle into a single exit — plan parking accordingly."
+  },
+  {
+    "slug": "grand-prairie",
+    "name": "Grand Prairie",
+    "zone": "Mid-Cities",
+    "lat": 32.746,
+    "lng": -96.998,
+    "population": 200000,
+    "blurb": "Grand Prairie stretches from Joe Pool Lake's swim beaches to the pari-mutuel thunder of Lone Star Park, with Traders Village — Texas's biggest weekend flea market since 1973 — in between. Epic Waters' indoor waterpark and the Asia Times Square night market make it a city of genuinely cheap, genuinely fun weekends."
+  },
+  {
+    "slug": "mansfield",
+    "name": "Mansfield",
+    "zone": "South Metro",
+    "lat": 32.563,
+    "lng": -97.142,
+    "population": 75000,
+    "blurb": "Mansfield rebuilt its historic downtown around the LOT, an outdoor music venue where lawn chairs and food trucks fill Friday nights, and Hawaiian Falls waterpark carries the summers. Katherine Rose Memorial Park's arched bridges and the growing Main Street restaurant row give the south side a weekend anchor of its own."
+  },
+  {
+    "slug": "burleson",
+    "name": "Burleson",
+    "zone": "South Metro",
+    "lat": 32.542,
+    "lng": -97.321,
+    "population": 51000,
+    "blurb": "Burleson's Old Town is one of the south side's pleasant surprises — a restored brick main street with wine bars, a classic soda fountain, and free summer concerts under the water tower. Kelly Clarkson grew up here, and the town leans into it; the Russell Farm Art Center adds a working blacksmith shop and galleries."
+  },
+  {
+    "slug": "waxahachie",
+    "name": "Waxahachie",
+    "zone": "South Metro",
+    "lat": 32.387,
+    "lng": -96.848,
+    "population": 45000,
+    "blurb": "Waxahachie circles the most photographed courthouse in Texas — a nine-story red sandstone Romanesque landmark — with a square full of antique stores and the state's longest-running community theater. Gingerbread-trimmed Victorian homes earned it the nickname 'Gingerbread City,' and the Scarborough Renaissance Festival takes over every spring."
+  },
+  {
+    "slug": "garland",
+    "name": "Garland",
+    "zone": "East Metro",
+    "lat": 32.913,
+    "lng": -96.639,
+    "population": 245000,
+    "blurb": "Garland's downtown square has quietly become the east side's best hang: the restored Plaza Theatre, brewery taprooms, and a DART rail stop that makes it one of the few suburban squares you can reach without a car. Firewheel Town Center handles the retail weekends, and Lake Ray Hubbard's western shore handles the sunsets."
+  },
+  {
+    "slug": "rowlett",
+    "name": "Rowlett",
+    "zone": "East Metro",
+    "lat": 32.903,
+    "lng": -96.564,
+    "population": 67000,
+    "blurb": "Rowlett sits on a peninsula in Lake Ray Hubbard, and its Sapphire Bay development is turning the shoreline into the east side's next big waterfront. For now, locals know it for Paddle Point Park's launch ramps, the Village of Rowlett's main-street events, and quick access to both Dallas and the lake in the same hour."
+  },
+  {
+    "slug": "rockwall",
+    "name": "Rockwall",
+    "zone": "East Metro",
+    "lat": 32.931,
+    "lng": -96.46,
+    "population": 47000,
+    "blurb": "Rockwall owns the best sunset in the Metroplex: the Harbor district's lighthouse and restaurant terraces face due west across Lake Ray Hubbard. The county seat's historic square adds boutiques and a farmers market, and the mysterious buried rock wall that named the town still fuels local legend."
+  },
+  {
+    "slug": "wylie",
+    "name": "Wylie",
+    "zone": "East Metro",
+    "lat": 33.015,
+    "lng": -96.539,
+    "population": 60000,
+    "blurb": "Wylie's Ballard Avenue is a genuine surviving main street — awnings, brick storefronts, and the Olde City Park gazebo — that hosts one of the region's best small-town festival calendars, from Bluegrass on Ballard to the Pedal Car races. Wedged between Lavon and Ray Hubbard, it has two lakes' worth of shoreline minutes away."
+  },
+  {
+    "slug": "mesquite",
+    "name": "Mesquite",
+    "zone": "East Metro",
+    "lat": 32.767,
+    "lng": -96.599,
+    "population": 150000,
+    "blurb": "Mesquite is the self-proclaimed Rodeo Capital of Texas, and the Mesquite Championship Rodeo has run under its arena roof since 1958 — summer Saturdays here mean bull riding, not brunch lines. Devil's Bowl Speedway adds dirt-track racing, and the Mesquite Arts Center keeps a legit gallery and symphony calendar."
+  },
+  {
+    "slug": "forney",
+    "name": "Forney",
+    "zone": "East Metro",
+    "lat": 32.748,
+    "lng": -96.472,
+    "population": 27000,
+    "blurb": "Forney was once dubbed the Antique Capital of Texas by the state legislature, and the dealers along Broad Street still back the title up. The old downtown is gaining coffee roasters and smokehouses as Kaufman County booms, and Forney Community Park's tournament fields pull in youth-sports crowds every weekend."
+  },
+  {
+    "slug": "royse-city",
+    "name": "Royse City",
+    "zone": "East Metro",
+    "lat": 32.975,
+    "lng": -96.333,
+    "population": 18000,
+    "blurb": "Royse City marks the eastern frontier of the Metroplex, where I-30 traffic gives way to Hunt County farmland. Its Main Street keeps a working soda fountain feel with mural-backed patios and the beloved Soulman's Bar-B-Que original, and the annual FunFest parade still shuts the whole downtown for a weekend."
+  }
+]

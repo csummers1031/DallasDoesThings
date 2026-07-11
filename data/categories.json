@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "best-restaurants",
+    "name": "Restaurants",
+    "pluralNoun": "restaurants",
+    "introPattern": "From white-tablecloth splurges to strip-mall gems, these are the {count} restaurants in {city} our editors actually send friends to — ranked for food first, scene second."
+  },
+  {
+    "slug": "best-dive-bars",
+    "name": "Dive Bars",
+    "pluralNoun": "dive bars",
+    "introPattern": "Cheap pours, sticky floors, regulars who never left — these {count} {city} dive bars are the real thing, vetted in person and ranked by character per dollar."
+  },
+  {
+    "slug": "best-patios",
+    "name": "Patios",
+    "pluralNoun": "patios",
+    "introPattern": "Texas weekends live outdoors. These {count} patios in {city} earn their tables with shade, breeze, misters, and views — ranked for the hours you'll actually want to sit there."
+  },
+  {
+    "slug": "best-brunch",
+    "name": "Brunch Spots",
+    "pluralNoun": "brunch spots",
+    "introPattern": "Weekend brunch in {city}, solved: {count} spots ranked by the things that matter — wait times, coffee refills, and whether the kitchen respects a runny yolk."
+  },
+  {
+    "slug": "best-date-night",
+    "name": "Date Night Spots",
+    "pluralNoun": "date night spots",
+    "introPattern": "Anniversary, third date, or apology dinner — these {count} {city} spots deliver the lighting, the pacing, and the food to carry the conversation."
+  },
+  {
+    "slug": "best-coffee-shops",
+    "name": "Coffee Shops",
+    "pluralNoun": "coffee shops",
+    "introPattern": "Laptop camps, third places, and serious roasters: the {count} best coffee shops in {city}, ranked by the cup first and the wifi second."
+  }
+]

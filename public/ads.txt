@@ -1,0 +1,6 @@
+# ads.txt for dallasdoesthings.com
+# Uncomment and fill in your AdSense publisher ID after approval:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# On Mediavine/Raptive migration, replace this file with the ads.txt
+# your ad management partner provides.

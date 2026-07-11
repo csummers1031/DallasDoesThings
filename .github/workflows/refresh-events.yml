@@ -1,0 +1,57 @@
+# Dormant event refresh: does nothing (green) until the TICKETMASTER_KEY
+# repo secret is configured. Activate by adding the secret — no code changes.
+name: Refresh events
+
+on:
+  schedule:
+    # Twice weekly: Tuesday and Friday, 11:00 UTC (~6am Central)
+    - cron: "0 11 * * 2,5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for API key (dormant guard)
+        id: guard
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+        run: |
+          if [ -z "$TICKETMASTER_KEY" ]; then
+            echo "Dormant: no TICKETMASTER_KEY secret configured. Exiting cleanly."
+            echo "active=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.guard.outputs.active == 'true'
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        if: steps.guard.outputs.active == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Ingest events (Ticketmaster Discovery API)
+        if: steps.guard.outputs.active == 'true'
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+        run: node scripts/ingest-events.mjs
+
+      - name: Commit if changed (push triggers Vercel rebuild)
+        if: steps.guard.outputs.active == 'true'
+        run: |
+          if git diff --quiet -- data/events.json; then
+            echo "No event changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/events.json
+          git commit -m "chore: refresh events from Ticketmaster"
+          git push

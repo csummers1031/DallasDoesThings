@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-zinc-300 antialiased;
+  }
+  ::selection {
+    @apply bg-neon-teal/30 text-white;
+  }
+}
